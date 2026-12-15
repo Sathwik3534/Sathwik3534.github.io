@@ -81,7 +81,7 @@ export const profile: Profile = {
     after: 'software, from silicon to the cloud.',
   },
   intro:
-    "I'm a 3rd-year B.Tech student in Electronics & Instrumentation Engineering at VNRVJIET, Hyderabad. I'm working toward Application Security roles, focused on AI and LLM security.",
+    "I'm a final-year B.Tech student in Electronics & Instrumentation Engineering at VNRVJIET, Hyderabad. I'm working toward Application Security roles, focused on AI and LLM security.",
   email: 'sathwikmarri2004@gmail.com',
   github: 'https://github.com/Sathwik3534',
   linkedin: 'https://www.linkedin.com/in/sathwik-marri-ba9769293/',
@@ -263,7 +263,7 @@ export const certifications: Certification[] = [
 export const stats: Stat[] = [
   { value: String(projects.length), label: 'projects built' },
   { value: String(certifications.length), label: 'certifications' },
-  { value: '3rd', label: 'year of B.Tech, EIE' },
+  { value: '4th', label: 'final year of B.Tech, EIE' },
   { value: 'AppSec + AI', label: 'where I am headed' },
 ]
 
